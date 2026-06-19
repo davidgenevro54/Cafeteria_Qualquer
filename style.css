@@ -6,3 +6,9 @@
     color: white;
     padding: 100px 0;
 }
+
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
